@@ -1,0 +1,914 @@
+{
+  "users": [
+    {
+      "email": "demo@example.com",
+      "verified": true,
+      "registeredAt": "2026-05-22T07:03:05.370Z"
+    },
+    {
+      "email": "fff@example.com",
+      "verified": false,
+      "registeredAt": "2026-06-21T07:04:47.759Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "seed-exp-0-0",
+      "email": "demo@example.com",
+      "amount": 145,
+      "category": "Food",
+      "date": "2026-06-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-0-1",
+      "email": "demo@example.com",
+      "amount": 236,
+      "category": "Utilities",
+      "date": "2026-06-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-0-3",
+      "email": "demo@example.com",
+      "amount": 499,
+      "category": "Entertainment",
+      "date": "2026-06-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-0-4",
+      "email": "demo@example.com",
+      "amount": 625,
+      "category": "Transit",
+      "date": "2026-06-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-0-5",
+      "email": "demo@example.com",
+      "amount": 725,
+      "category": "SaaS",
+      "date": "2026-06-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-0-6",
+      "email": "demo@example.com",
+      "amount": 853,
+      "category": "Healthcare",
+      "date": "2026-06-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-1-0",
+      "email": "demo@example.com",
+      "amount": 112,
+      "category": "Food",
+      "date": "2026-05-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-1-1",
+      "email": "demo@example.com",
+      "amount": 232,
+      "category": "Utilities",
+      "date": "2026-05-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-1-3",
+      "email": "demo@example.com",
+      "amount": 472,
+      "category": "Entertainment",
+      "date": "2026-05-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-1-4",
+      "email": "demo@example.com",
+      "amount": 587,
+      "category": "Transit",
+      "date": "2026-05-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-1-5",
+      "email": "demo@example.com",
+      "amount": 744,
+      "category": "SaaS",
+      "date": "2026-05-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-1-6",
+      "email": "demo@example.com",
+      "amount": 842,
+      "category": "Healthcare",
+      "date": "2026-05-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-2-0",
+      "email": "demo@example.com",
+      "amount": 111,
+      "category": "Food",
+      "date": "2026-04-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-2-1",
+      "email": "demo@example.com",
+      "amount": 264,
+      "category": "Utilities",
+      "date": "2026-04-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-2-3",
+      "email": "demo@example.com",
+      "amount": 472,
+      "category": "Entertainment",
+      "date": "2026-04-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-2-4",
+      "email": "demo@example.com",
+      "amount": 630,
+      "category": "Transit",
+      "date": "2026-04-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-2-5",
+      "email": "demo@example.com",
+      "amount": 730,
+      "category": "SaaS",
+      "date": "2026-04-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-2-6",
+      "email": "demo@example.com",
+      "amount": 861,
+      "category": "Healthcare",
+      "date": "2026-04-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-3-0",
+      "email": "demo@example.com",
+      "amount": 114,
+      "category": "Food",
+      "date": "2026-03-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-3-1",
+      "email": "demo@example.com",
+      "amount": 259,
+      "category": "Utilities",
+      "date": "2026-03-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-3-3",
+      "email": "demo@example.com",
+      "amount": 490,
+      "category": "Entertainment",
+      "date": "2026-03-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-3-4",
+      "email": "demo@example.com",
+      "amount": 604,
+      "category": "Transit",
+      "date": "2026-03-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-3-5",
+      "email": "demo@example.com",
+      "amount": 725,
+      "category": "SaaS",
+      "date": "2026-03-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-3-6",
+      "email": "demo@example.com",
+      "amount": 849,
+      "category": "Healthcare",
+      "date": "2026-03-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-4-0",
+      "email": "demo@example.com",
+      "amount": 130,
+      "category": "Food",
+      "date": "2026-02-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-4-1",
+      "email": "demo@example.com",
+      "amount": 246,
+      "category": "Utilities",
+      "date": "2026-02-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-4-3",
+      "email": "demo@example.com",
+      "amount": 492,
+      "category": "Entertainment",
+      "date": "2026-02-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-4-4",
+      "email": "demo@example.com",
+      "amount": 620,
+      "category": "Transit",
+      "date": "2026-02-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-4-5",
+      "email": "demo@example.com",
+      "amount": 702,
+      "category": "SaaS",
+      "date": "2026-02-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-4-6",
+      "email": "demo@example.com",
+      "amount": 843,
+      "category": "Healthcare",
+      "date": "2026-02-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-5-0",
+      "email": "demo@example.com",
+      "amount": 133,
+      "category": "Food",
+      "date": "2026-01-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-5-1",
+      "email": "demo@example.com",
+      "amount": 252,
+      "category": "Utilities",
+      "date": "2026-01-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-5-3",
+      "email": "demo@example.com",
+      "amount": 492,
+      "category": "Entertainment",
+      "date": "2026-01-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-5-4",
+      "email": "demo@example.com",
+      "amount": 628,
+      "category": "Transit",
+      "date": "2026-01-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-5-5",
+      "email": "demo@example.com",
+      "amount": 722,
+      "category": "SaaS",
+      "date": "2026-01-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-5-6",
+      "email": "demo@example.com",
+      "amount": 866,
+      "category": "Healthcare",
+      "date": "2026-01-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-6-0",
+      "email": "demo@example.com",
+      "amount": 128,
+      "category": "Food",
+      "date": "2025-12-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-6-1",
+      "email": "demo@example.com",
+      "amount": 265,
+      "category": "Utilities",
+      "date": "2025-12-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-6-3",
+      "email": "demo@example.com",
+      "amount": 502,
+      "category": "Entertainment",
+      "date": "2025-12-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-6-4",
+      "email": "demo@example.com",
+      "amount": 594,
+      "category": "Transit",
+      "date": "2025-12-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-6-5",
+      "email": "demo@example.com",
+      "amount": 748,
+      "category": "SaaS",
+      "date": "2025-12-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-6-6",
+      "email": "demo@example.com",
+      "amount": 838,
+      "category": "Healthcare",
+      "date": "2025-12-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-7-0",
+      "email": "demo@example.com",
+      "amount": 142,
+      "category": "Food",
+      "date": "2025-11-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-7-1",
+      "email": "demo@example.com",
+      "amount": 223,
+      "category": "Utilities",
+      "date": "2025-11-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-7-3",
+      "email": "demo@example.com",
+      "amount": 496,
+      "category": "Entertainment",
+      "date": "2025-11-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-7-4",
+      "email": "demo@example.com",
+      "amount": 583,
+      "category": "Transit",
+      "date": "2025-11-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-7-5",
+      "email": "demo@example.com",
+      "amount": 732,
+      "category": "SaaS",
+      "date": "2025-11-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-7-6",
+      "email": "demo@example.com",
+      "amount": 859,
+      "category": "Healthcare",
+      "date": "2025-11-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-8-0",
+      "email": "demo@example.com",
+      "amount": 140,
+      "category": "Food",
+      "date": "2025-10-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-8-1",
+      "email": "demo@example.com",
+      "amount": 250,
+      "category": "Utilities",
+      "date": "2025-10-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-8-3",
+      "email": "demo@example.com",
+      "amount": 484,
+      "category": "Entertainment",
+      "date": "2025-10-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-8-4",
+      "email": "demo@example.com",
+      "amount": 604,
+      "category": "Transit",
+      "date": "2025-10-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-8-5",
+      "email": "demo@example.com",
+      "amount": 703,
+      "category": "SaaS",
+      "date": "2025-10-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-8-6",
+      "email": "demo@example.com",
+      "amount": 822,
+      "category": "Healthcare",
+      "date": "2025-10-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-9-0",
+      "email": "demo@example.com",
+      "amount": 144,
+      "category": "Food",
+      "date": "2025-09-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-9-1",
+      "email": "demo@example.com",
+      "amount": 236,
+      "category": "Utilities",
+      "date": "2025-09-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-9-3",
+      "email": "demo@example.com",
+      "amount": 479,
+      "category": "Entertainment",
+      "date": "2025-09-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-9-4",
+      "email": "demo@example.com",
+      "amount": 623,
+      "category": "Transit",
+      "date": "2025-09-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-9-5",
+      "email": "demo@example.com",
+      "amount": 721,
+      "category": "SaaS",
+      "date": "2025-09-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-9-6",
+      "email": "demo@example.com",
+      "amount": 833,
+      "category": "Healthcare",
+      "date": "2025-09-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-10-0",
+      "email": "demo@example.com",
+      "amount": 147,
+      "category": "Food",
+      "date": "2025-08-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-10-1",
+      "email": "demo@example.com",
+      "amount": 249,
+      "category": "Utilities",
+      "date": "2025-08-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-10-3",
+      "email": "demo@example.com",
+      "amount": 487,
+      "category": "Entertainment",
+      "date": "2025-08-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-10-4",
+      "email": "demo@example.com",
+      "amount": 609,
+      "category": "Transit",
+      "date": "2025-08-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-10-5",
+      "email": "demo@example.com",
+      "amount": 721,
+      "category": "SaaS",
+      "date": "2025-08-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-10-6",
+      "email": "demo@example.com",
+      "amount": 854,
+      "category": "Healthcare",
+      "date": "2025-08-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-11-0",
+      "email": "demo@example.com",
+      "amount": 103,
+      "category": "Food",
+      "date": "2025-07-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-11-1",
+      "email": "demo@example.com",
+      "amount": 234,
+      "category": "Utilities",
+      "date": "2025-07-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-11-3",
+      "email": "demo@example.com",
+      "amount": 487,
+      "category": "Entertainment",
+      "date": "2025-07-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-11-4",
+      "email": "demo@example.com",
+      "amount": 597,
+      "category": "Transit",
+      "date": "2025-07-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-11-5",
+      "email": "demo@example.com",
+      "amount": 747,
+      "category": "SaaS",
+      "date": "2025-07-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-11-6",
+      "email": "demo@example.com",
+      "amount": 849,
+      "category": "Healthcare",
+      "date": "2025-07-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-12-0",
+      "email": "demo@example.com",
+      "amount": 117,
+      "category": "Food",
+      "date": "2025-06-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-12-1",
+      "email": "demo@example.com",
+      "amount": 217,
+      "category": "Utilities",
+      "date": "2025-06-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-12-3",
+      "email": "demo@example.com",
+      "amount": 447,
+      "category": "Entertainment",
+      "date": "2025-06-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-12-4",
+      "email": "demo@example.com",
+      "amount": 557,
+      "category": "Transit",
+      "date": "2025-06-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-12-5",
+      "email": "demo@example.com",
+      "amount": 646,
+      "category": "SaaS",
+      "date": "2025-06-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-12-6",
+      "email": "demo@example.com",
+      "amount": 782,
+      "category": "Healthcare",
+      "date": "2025-06-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-13-0",
+      "email": "demo@example.com",
+      "amount": 119,
+      "category": "Food",
+      "date": "2025-05-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-13-1",
+      "email": "demo@example.com",
+      "amount": 236,
+      "category": "Utilities",
+      "date": "2025-05-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-13-3",
+      "email": "demo@example.com",
+      "amount": 444,
+      "category": "Entertainment",
+      "date": "2025-05-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-13-4",
+      "email": "demo@example.com",
+      "amount": 567,
+      "category": "Transit",
+      "date": "2025-05-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-13-5",
+      "email": "demo@example.com",
+      "amount": 662,
+      "category": "SaaS",
+      "date": "2025-05-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-13-6",
+      "email": "demo@example.com",
+      "amount": 769,
+      "category": "Healthcare",
+      "date": "2025-05-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-14-0",
+      "email": "demo@example.com",
+      "amount": 96,
+      "category": "Food",
+      "date": "2025-04-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-14-1",
+      "email": "demo@example.com",
+      "amount": 202,
+      "category": "Utilities",
+      "date": "2025-04-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-14-3",
+      "email": "demo@example.com",
+      "amount": 442,
+      "category": "Entertainment",
+      "date": "2025-04-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-14-4",
+      "email": "demo@example.com",
+      "amount": 528,
+      "category": "Transit",
+      "date": "2025-04-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-14-5",
+      "email": "demo@example.com",
+      "amount": 635,
+      "category": "SaaS",
+      "date": "2025-04-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-14-6",
+      "email": "demo@example.com",
+      "amount": 756,
+      "category": "Healthcare",
+      "date": "2025-04-14",
+      "description": "Monthly payment for Healthcare"
+    },
+    {
+      "id": "seed-exp-15-0",
+      "email": "demo@example.com",
+      "amount": 124,
+      "category": "Food",
+      "date": "2025-03-14",
+      "description": "Monthly payment for Food"
+    },
+    {
+      "id": "seed-exp-15-1",
+      "email": "demo@example.com",
+      "amount": 201,
+      "category": "Utilities",
+      "date": "2025-03-14",
+      "description": "Monthly payment for Utilities"
+    },
+    {
+      "id": "seed-exp-15-3",
+      "email": "demo@example.com",
+      "amount": 438,
+      "category": "Entertainment",
+      "date": "2025-03-14",
+      "description": "Monthly payment for Entertainment"
+    },
+    {
+      "id": "seed-exp-15-4",
+      "email": "demo@example.com",
+      "amount": 555,
+      "category": "Transit",
+      "date": "2025-03-14",
+      "description": "Monthly payment for Transit"
+    },
+    {
+      "id": "seed-exp-15-5",
+      "email": "demo@example.com",
+      "amount": 642,
+      "category": "SaaS",
+      "date": "2025-03-14",
+      "description": "Monthly payment for SaaS"
+    },
+    {
+      "id": "seed-exp-15-6",
+      "email": "demo@example.com",
+      "amount": 738,
+      "category": "Healthcare",
+      "date": "2025-03-14",
+      "description": "Monthly payment for Healthcare"
+    }
+  ],
+  "savings": [
+    {
+      "id": "seed-sav-0",
+      "email": "demo@example.com",
+      "amount": 2249,
+      "category": "Salary Savings",
+      "date": "2026-06-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-1",
+      "email": "demo@example.com",
+      "amount": 1654,
+      "category": "Salary Savings",
+      "date": "2026-05-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-2",
+      "email": "demo@example.com",
+      "amount": 1883,
+      "category": "Salary Savings",
+      "date": "2026-04-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-3",
+      "email": "demo@example.com",
+      "amount": 1757,
+      "category": "Salary Savings",
+      "date": "2026-03-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-4",
+      "email": "demo@example.com",
+      "amount": 2057,
+      "category": "Salary Savings",
+      "date": "2026-02-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-5",
+      "email": "demo@example.com",
+      "amount": 1968,
+      "category": "Salary Savings",
+      "date": "2026-01-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-6",
+      "email": "demo@example.com",
+      "amount": 1915,
+      "category": "Salary Savings",
+      "date": "2025-12-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-7",
+      "email": "demo@example.com",
+      "amount": 1795,
+      "category": "Salary Savings",
+      "date": "2025-11-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-8",
+      "email": "demo@example.com",
+      "amount": 1745,
+      "category": "Salary Savings",
+      "date": "2025-10-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-9",
+      "email": "demo@example.com",
+      "amount": 2108,
+      "category": "Salary Savings",
+      "date": "2025-09-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-10",
+      "email": "demo@example.com",
+      "amount": 2186,
+      "category": "Salary Savings",
+      "date": "2025-08-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-11",
+      "email": "demo@example.com",
+      "amount": 1586,
+      "category": "Salary Savings",
+      "date": "2025-07-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-12",
+      "email": "demo@example.com",
+      "amount": 2574,
+      "category": "Salary Savings",
+      "date": "2025-06-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-13",
+      "email": "demo@example.com",
+      "amount": 2022,
+      "category": "Salary Savings",
+      "date": "2025-05-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-14",
+      "email": "demo@example.com",
+      "amount": 2147,
+      "category": "Salary Savings",
+      "date": "2025-04-14",
+      "description": "Monthly savings deposit"
+    },
+    {
+      "id": "seed-sav-15",
+      "email": "demo@example.com",
+      "amount": 2123,
+      "category": "Salary Savings",
+      "date": "2025-03-14",
+      "description": "Monthly savings deposit"
+    }
+  ]
+}
