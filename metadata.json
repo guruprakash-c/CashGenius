@@ -1,0 +1,6 @@
+{
+  "name": "CashGenius",
+  "description": "A neo-brutalist financial tracker and manager with advanced comparisons, CSV/Excel imports/exports, and detailed visual dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
